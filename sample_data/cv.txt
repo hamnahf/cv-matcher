@@ -1,0 +1,9 @@
+Alex Example
+Computer Science student
+
+Skills: Python, Java, SQL, Git, GitHub, pandas
+Projects:
+- Built a data pipeline in Python and SQL that validates records and stores them in a database.
+- Wrote unit tests with pytest and a small Streamlit dashboard for data visualization.
+- Trained machine learning models (scikit-learn) for a university course.
+Experience: Organized student events and worked in a team of five. Good communication skills.

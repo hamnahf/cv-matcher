@@ -1,0 +1,7 @@
+Working Student Applied AI
+
+We are looking for a student with programming knowledge (Python or JavaScript).
+You have experience with LLMs, prompt engineering and API integrations.
+Experience with Docker, Git and SQL is a plus.
+You are a team player with strong communication and problem-solving skills.
+You are interested in machine learning and generative AI.
